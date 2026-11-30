@@ -1,0 +1,15 @@
+import GluonHardness.ActualOuterRecoveryRuntime
+import GluonHardness.ActualInnerRecoveryRuntime
+import GluonHardness.ActualInnerRecovery
+import GluonHardness.ActualOuterRecovery
+import GluonHardness.OracleRescalingRuntime
+#print axioms SourceCountingReduction.ActualInnerRecovery.value_bridge
+#print axioms SourceCountingReduction.ActualInnerRecovery.recover_correct
+#print axioms SourceCountingReduction.ActualOuterRecovery.weighted_valid
+#print axioms SourceCountingReduction.ActualOuterRecovery.recover_correct
+#print axioms SourceCountingReduction.OracleRescalingRuntime.rescale_polytime
+
+#print axioms SourceCountingReduction.ActualInnerRecoveryRuntime.recover_polytime
+
+#print axioms SourceCountingReduction.ActualInnerRecovery.recover_valid
+#print axioms SourceCountingReduction.ActualOuterRecoveryRuntime.recover_polytime

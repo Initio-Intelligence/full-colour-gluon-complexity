@@ -1,0 +1,9 @@
+import GluonHardness.QueryFamilyRuntime
+#print axioms EncodedQueryFamily.row
+#print axioms EncodedQueryFamily.grid
+#print axioms EncodedQueryFamily.prepare
+#print axioms EncodedQueryFamily.compile
+#print axioms SourceCountingReduction.QueryFamilyRuntime.row_polytime
+#print axioms SourceCountingReduction.QueryFamilyRuntime.grid_polytime
+#print axioms SourceCountingReduction.QueryFamilyRuntime.prepare_polytime
+#print axioms SourceCountingReduction.QueryFamilyRuntime.compile_polytime

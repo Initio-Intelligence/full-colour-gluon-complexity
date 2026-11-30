@@ -1,0 +1,7 @@
+import GluonHardness.SeedScheduleRuntime
+#print axioms SourceCountingReduction.SeedScheduleRuntime.pairEncoding
+#print axioms SourceCountingReduction.SeedScheduleRuntime.inputEncoding
+#print axioms SourceCountingReduction.SeedScheduleRuntime.passPairs_polytime
+#print axioms SourceCountingReduction.SeedScheduleRuntime.mixingPairs_polytime
+#print axioms SourceCountingReduction.SeedScheduleRuntime.schedulePairs_polytime
+#print axioms SourceCountingReduction.SeedScheduleRuntime.parentArrays_polytime

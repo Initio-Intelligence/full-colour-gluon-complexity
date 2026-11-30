@@ -1,0 +1,32 @@
+import GluonHardness.CNFOrderedCubic
+
+#print axioms SourceCountingReduction.EncodedOrderedCNF.cycleEdge
+#print axioms SourceCountingReduction.EncodedOrderedCNF.graph
+#print axioms SourceCountingReduction.EncodedOrderedCNF.Input
+#print axioms SourceCountingReduction.EncodedOrderedCNF.Output
+#print axioms SourceCountingReduction.EncodedOrderedCNF.compile
+#print axioms SourceCountingReduction.CNFOrderedSemantics.Certificate
+#print axioms SourceCountingReduction.CNFOrderedSemantics.data
+#print axioms SourceCountingReduction.CNFOrderedSemantics.mem_graph
+#print axioms SourceCountingReduction.CNFOrderedSemantics.independent_iff
+#print axioms SourceCountingReduction.CNFOrderedSemantics.data_satisfiable
+#print axioms SourceCountingReduction.CNFOrderedSemantics.compiled_threshold
+#print axioms SourceCountingReduction.CNFOrderedDegree.degree_formula
+#print axioms SourceCountingReduction.CNFOrderedDegree.hit_cycle_false
+#print axioms SourceCountingReduction.CNFOrderedDegree.hit_cycle_true
+#print axioms SourceCountingReduction.CNFOrderedDegree.hit_cycle_clause
+#print axioms SourceCountingReduction.CNFOrderedDegree.degree_variable
+#print axioms SourceCountingReduction.CNFOrderedDegree.degree_clause
+#print axioms SourceCountingReduction.CNFOrderedDegree.degree_le_three
+#print axioms SourceCountingReduction.CNFOrderedDegree.edge_valid
+#print axioms SourceCountingReduction.CNFOrderedRuntime.inputEncoding
+#print axioms SourceCountingReduction.CNFOrderedRuntime.outputEncoding
+#print axioms SourceCountingReduction.CNFOrderedRuntime.tableInputEncoding
+#print axioms SourceCountingReduction.CNFOrderedRuntime.cycleEdge_polytime
+#print axioms SourceCountingReduction.CNFOrderedRuntime.graph_polytime
+#print axioms SourceCountingReduction.CNFOrderedRuntime.compile_polytime
+#print axioms SourceCountingReduction.CNFOrderedCubic.compile
+#print axioms SourceCountingReduction.CNFOrderedCubic.correct
+#print axioms SourceCountingReduction.CNFOrderedCubic.cubic
+#print axioms SourceCountingReduction.CNFOrderedCubic.edges_valid
+#print axioms SourceCountingReduction.CNFOrderedCubic.polytime

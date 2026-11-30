@@ -1,0 +1,13 @@
+name = "GluonHardness"
+defaultTargets = ["GluonHardness"]
+
+# Turing machines, polynomial time and the classes P, NP, BPP and #P come from
+# complexitylib, which also pins cslib and Mathlib.
+[[require]]
+name = "complexitylib"
+git = "https://github.com/cslib-community/complexitylib"
+rev = "ec8c7a024e3a1e39bd899c256be5dc2bd94f4d8c"
+
+[[lean_lib]]
+name = "GluonHardness"
+globs = ["GluonHardness.+"]

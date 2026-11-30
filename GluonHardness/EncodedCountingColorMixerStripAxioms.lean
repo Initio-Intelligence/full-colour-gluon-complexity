@@ -1,0 +1,88 @@
+import GluonHardness.EncodedCountingColorMixerStrip
+import GluonHardness.EncodedCountingColorMixerStripCoordinates
+import GluonHardness.EncodedCountingColorMixerStripArithmetic
+import GluonHardness.EncodedCountingColorMixerStripRotation
+import GluonHardness.EncodedCountingColorMixerStripEndpoints
+import GluonHardness.EncodedCountingColorMixerStripClasses
+import GluonHardness.EncodedCountingColorMixerStripData
+import Lean.Util.CollectAxioms
+open Lean Elab Command in
+run_cmd do
+  let allowed : List Name := [``propext, ``Classical.choice, ``Quot.sound]
+  for name in [``EncodedCountingColorMixerStrip.Edge,
+      ``EncodedCountingColorMixerStrip.Output,
+      ``EncodedCountingColorMixerStrip.leftTable,
+      ``EncodedCountingColorMixerStrip.rightTable,
+      ``EncodedCountingColorMixerStrip.nextTable,
+      ``EncodedCountingColorMixerStrip.classTable,
+      ``EncodedCountingColorMixerStrip.vertex,
+      ``EncodedCountingColorMixerStrip.edge,
+      ``EncodedCountingColorMixerStrip.next,
+      ``EncodedCountingColorMixerStrip.edges,
+      ``EncodedCountingColorMixerStrip.rotation,
+      ``EncodedCountingColorMixerStrip.classes,
+      ``EncodedCountingColorMixerStrip.terminals,
+      ``EncodedCountingColorMixerStrip.compile,
+      ``EncodedCountingColorMixerStrip.edgeEncoding,
+      ``EncodedCountingColorMixerStrip.outputEncoding,
+      ``EncodedCountingColorMixerStrip.vertex_unary_polytime,
+      ``EncodedCountingColorMixerStrip.edge_unary_polytime,
+      ``EncodedCountingColorMixerStrip.next_unary_polytime,
+      ``EncodedCountingColorMixerStrip.edge_polytime,
+      ``EncodedCountingColorMixerStrip.next_polytime,
+      ``EncodedCountingColorMixerStrip.edges_polytime,
+      ``EncodedCountingColorMixerStrip.rotation_polytime,
+      ``EncodedCountingColorMixerStrip.classes_polytime,
+      ``EncodedCountingColorMixerStrip.terminals_polytime,
+      ``EncodedCountingColorMixerStrip.compile_polytime,
+      ``EncodedCountingColorMixerStripCoordinates.number,
+      ``EncodedCountingColorMixerStripCoordinates.vertexNumber,
+      ``EncodedCountingColorMixerStripCoordinates.number_old,
+      ``EncodedCountingColorMixerStripCoordinates.number_new,
+      ``EncodedCountingColorMixerStripCoordinates.number_bound,
+      ``EncodedCountingColorMixerStripCoordinates.vertexNumber_old,
+      ``EncodedCountingColorMixerStripCoordinates.vertexNumber_new,
+      ``EncodedCountingColorMixerStripCoordinates.output_number,
+      ``EncodedCountingColorMixerStripCoordinates.output_flip_number,
+      ``EncodedCountingColorMixerStripCoordinates.input_number,
+      ``EncodedCountingColorMixerStripCoordinates.output_label,
+      ``EncodedCountingColorMixerStripCoordinates.output_flip_label,
+      ``EncodedCountingColorMixerStripCoordinates.input_label,
+      ``EncodedCountingColorMixerStripCoordinates.input_flip_label,
+      ``EncodedCountingColorMixerStripArithmetic.swapNumber,
+      ``EncodedCountingColorMixerStripArithmetic.next_old,
+      ``EncodedCountingColorMixerStripArithmetic.next_new,
+      ``EncodedCountingColorMixerStripRotation.number_injective,
+      ``EncodedCountingColorMixerStripRotation.number_swap,
+      ``EncodedCountingColorMixerStripRotation.output_next_number,
+      ``EncodedCountingColorMixerStripRotation.rotation_numeric,
+      ``EncodedCountingColorMixerStripRotation.rotation_length,
+      ``EncodedCountingColorMixerStripRotation.rotation_lookup,
+      ``EncodedCountingColorMixerStripEndpoints.localLabel,
+      ``EncodedCountingColorMixerStripEndpoints.localLabel_eq,
+      ``EncodedCountingColorMixerStripEndpoints.addedLabel_numeric,
+      ``EncodedCountingColorMixerStripEndpoints.label_numeric,
+      ``EncodedCountingColorMixerStripEndpoints.numbered_label,
+      ``EncodedCountingColorMixerStripEndpoints.local_left,
+      ``EncodedCountingColorMixerStripEndpoints.local_right,
+      ``EncodedCountingColorMixerStripEndpoints.edge_eq,
+      ``EncodedCountingColorMixerStripEndpoints.edges_length,
+      ``EncodedCountingColorMixerStripEndpoints.edges_lookup,
+      ``EncodedCountingColorMixerStripEndpoints.terminals_eq,
+      ``EncodedCountingColorMixerStripClasses.class_numeric,
+      ``EncodedCountingColorMixerStripClasses.class_eq,
+      ``EncodedCountingColorMixerStripClasses.classes_length,
+      ``EncodedCountingColorMixerStripClasses.classes_lookup,
+      ``EncodedCountingColorMixerStripData.binaryDataEncoding,
+      ``EncodedCountingColorMixerStripData.data,
+      ``EncodedCountingColorMixerStripData.data_binary_polytime,
+      ``EncodedCountingColorMixerStripData.data_polytime,
+      ``EncodedCountingColorMixerStripData.list_eq_of_lookup,
+      ``EncodedCountingColorMixerStripData.edges_eq,
+      ``EncodedCountingColorMixerStripData.classes_eq,
+      ``EncodedCountingColorMixerStripData.rotation_eq,
+      ``EncodedCountingColorMixerStripData.data_eq] do
+    let axs ← collectAxioms name
+    unless (axs.filter fun ax=>!allowed.contains ax).isEmpty do
+      throwError "Unexpected axioms {name}: {axs}"
+  logInfo "Encoded color mixer strip inventory passed (73)."

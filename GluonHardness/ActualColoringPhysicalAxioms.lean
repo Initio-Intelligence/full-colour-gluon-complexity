@@ -1,0 +1,11 @@
+import GluonHardness.ActualWordRecoverySites
+import GluonHardness.ActualColoringPhysical
+#print axioms SourceCountingReduction.ActualWordRecoverySites.queries_eq
+#print axioms SourceCountingReduction.ActualWordRecoverySites.recover_valid
+#print axioms SourceCountingReduction.ActualWordRecoverySites.oracle_error
+#print axioms SourceCountingReduction.ActualColoringPhysical.query_family_eq
+#print axioms SourceCountingReduction.ActualColoringPhysical.query_admissible
+#print axioms SourceCountingReduction.ActualColoringPhysical.coloring_count
+#print axioms SourceCountingReduction.ActualColoringPhysical.stable_query_family_eq
+#print axioms SourceCountingReduction.ActualColoringPhysical.stable_query_admissible
+#print axioms SourceCountingReduction.ActualColoringPhysical.stable_coloring_count

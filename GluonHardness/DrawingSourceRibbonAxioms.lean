@@ -1,0 +1,65 @@
+import GluonHardness.DrawingSourceRibbon
+import Lean.Util.CollectAxioms
+
+open Lean Elab Command in
+run_cmd do
+  let allowed : List Name := [``propext, ``Classical.choice, ``Quot.sound]
+  for name in [``VariableSubdivision.Suppression.sourceLabel,
+      ``VariableSubdivision.Suppression.liftedLabel,
+      ``VariableSubdivision.Suppression.liftedRotation,
+      ``VariableSubdivision.Suppression.lifted_commutes,
+      ``VariableSubdivision.Suppression.lifted_sameCycle,
+      ``VariableSubdivision.Suppression.lifted_label_step,
+      ``VariableSubdivision.Suppression.lifted_label_left,
+      ``VariableSubdivision.Suppression.lifted_label_right,
+      ``VariableSubdivision.Suppression.lifted_label_old,
+      ``VariableSubdivision.Suppression.lifted_label_new,
+      ``VariableSubdivision.Suppression.oldDart_injective,
+      ``VariableSubdivision.Suppression.newDart_injective,
+      ``VariableSubdivision.Suppression.rotation_old_exists,
+      ``VariableSubdivision.Suppression.next,
+      ``VariableSubdivision.Suppression.next_spec,
+      ``VariableSubdivision.Suppression.next_injective,
+      ``VariableSubdivision.Suppression.sourceRotation,
+      ``VariableSubdivision.Suppression.sourceRotation_spec,
+      ``VariableSubdivision.Suppression.rotation_new_not_fixed,
+      ``VariableSubdivision.Suppression.rotation_new_forced,
+      ``VariableSubdivision.Suppression.lifted_eq_subdivision,
+      ``VariableSubdivision.Suppression.standard_eq,
+      ``VariableSubdivision.Suppression.old_sameCycle,
+      ``VariableSubdivision.Suppression.source_sameCycle,
+      ``VariableSubdivision.Suppression.source_surjective,
+      ``VariableSubdivision.Suppression.ribbon,
+      ``VariableSubdivision.GraphRibbonCoordinates.pulledGraph,
+      ``VariableSubdivision.GraphRibbonCoordinates.ribbon,
+      ``VariableSubdivision.GraphRibbonCoordinates.subdivision_incident,
+      ``SourceCountingReduction.DrawingSourceSubdivision.sourceGraph,
+      ``SourceCountingReduction.DrawingSourceSubdivision.extra,
+      ``SourceCountingReduction.DrawingSourceSubdivision.route_length,
+      ``SourceCountingReduction.DrawingSourceSubdivision.internalEquiv,
+      ``SourceCountingReduction.DrawingSourceSubdivision.vertexEquiv,
+      ``SourceCountingReduction.DrawingSourceSubdivision.point,
+      ``SourceCountingReduction.DrawingSourceSubdivision.point_injective,
+      ``SourceCountingReduction.DrawingSourceSubdivision.point_position,
+      ``SourceCountingReduction.DrawingSourceSubdivision.edgeEquiv,
+      ``SourceCountingReduction.DrawingSourceSubdivision.edgeEquiv_left,
+      ``SourceCountingReduction.DrawingSourceSubdivision.edgeEquiv_right,
+      ``SourceCountingReduction.DrawingSelectedCoordinates.gridPoint_injective,
+      ``SourceCountingReduction.DrawingSelectedCoordinates.point,
+      ``SourceCountingReduction.DrawingSelectedCoordinates.point_injective,
+      ``SourceCountingReduction.DrawingSelectedCoordinates.point_left,
+      ``SourceCountingReduction.DrawingSelectedCoordinates.point_right,
+      ``SourceCountingReduction.DrawingSelectedCoordinates.edges,
+      ``SourceCountingReduction.DrawingSelectedCoordinates.reverse,
+      ``SourceCountingReduction.DrawingSelectedCoordinates.darts,
+      ``SourceCountingReduction.DrawingSelectedCoordinates.targetPoint,
+      ``SourceCountingReduction.DrawingSelectedCoordinates.targetPoint_injective,
+      ``SourceCountingReduction.DrawingSelectedCoordinates.dart_left,
+      ``SourceCountingReduction.DrawingSelectedCoordinates.dart_right,
+      ``SourceCountingReduction.DrawingSourceRibbon.subdivisionRibbon,
+      ``SourceCountingReduction.DrawingSourceRibbon.ribbon] do
+    let axs ← collectAxioms name
+    let unexpected := axs.filter fun ax => !allowed.contains ax
+    unless unexpected.isEmpty do
+      throwError "Unexpected axioms for {name}: {unexpected}"
+  logInfo "Drawing source ribbon axiom allowlist passed (54 declarations)."

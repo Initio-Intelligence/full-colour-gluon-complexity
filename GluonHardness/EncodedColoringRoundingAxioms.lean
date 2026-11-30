@@ -1,0 +1,13 @@
+import GluonHardness.EncodedColoringRounding
+import GluonHardness.EncodedColoringRoundingRuntime
+#print axioms EncodedColoringRounding.powerEight_eq
+#print axioms EncodedColoringRounding.denominator_pos
+#print axioms EncodedColoringRounding.fraction_eq
+#print axioms EncodedColoringRounding.floor_div
+#print axioms EncodedColoringRounding.rounded_correct
+#print axioms EncodedColoringRounding.finalCount_correct
+#print axioms SourceCountingReduction.EncodedColoringRoundingRuntime.powerEight_polytime
+#print axioms SourceCountingReduction.EncodedColoringRoundingRuntime.positiveDenominator_polytime
+#print axioms SourceCountingReduction.EncodedColoringRoundingRuntime.rounded_polytime
+#print axioms SourceCountingReduction.EncodedColoringRoundingRuntime.finalCount_polytime
+#print axioms EncodedColoringRounding.finalCount

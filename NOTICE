@@ -1,0 +1,9 @@
+Full-colour gluon scattering is as hard as counting: Lean formalization
+Copyright 2026 Initio Intelligence
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+GluonHardness/PermutationCycles.lean is adapted from EdgeInsertion.lean in
+mysticflounder/lean-formalizations (commit db02244c25aecd74eb96d9186c922387824c1258),
+Copyright (c) 2026 Adam McKenna, licensed under the Apache License, Version 2.0
+(see LICENSE-PermutationCycles).

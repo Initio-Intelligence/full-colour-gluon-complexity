@@ -1,0 +1,68 @@
+import GluonHardness.CountingRibbonMirror
+import GluonHardness.CountingRibbonAmalgamation
+import GluonHardness.CountingLongEdgeRibbon
+import Lean.Util.CollectAxioms
+open Lean Elab Command in
+run_cmd do
+  let allowed : List Name := [``propext, ``Classical.choice, ``Quot.sound]
+  for name in [``CountingRibbonMirror.cycleInverse,
+      ``CountingRibbonMirror.orbitCount_inverse,
+      ``CountingRibbonMirror.pairInverse,
+      ``CountingRibbonMirror.involution_inverse,
+      ``CountingRibbonMirror.face_commutes,
+      ``CountingRibbonMirror.faceMirror,
+      ``CountingRibbonMirror.face_count,
+      ``CountingRibbonMirror.face_sameCycle,
+      ``CountingRibbonAmalgamation.sum_left,
+      ``CountingRibbonAmalgamation.sum_right,
+      ``CountingRibbonAmalgamation.first_not_cross,
+      ``CountingRibbonAmalgamation.first_left,
+      ``CountingRibbonAmalgamation.old_sameCycle,
+      ``CountingRibbonAmalgamation.edgeGlue,
+      ``CountingRibbonAmalgamation.edgeGlue_faces,
+      ``CountingRibbonAmalgamation.edgeGlue_boundary,
+      ``CountingRibbonAmalgamation.source_cut,
+      ``CountingRibbonAmalgamation.target_cut,
+      ``CountingRibbonAmalgamation.edgeGlue_vertices,
+      ``CountingRibbonAmalgamation.edgeGlue_old,
+      ``CountingRibbonAmalgamation.edgeGlue_components,
+      ``CountingRibbonAmalgamation.boundary_nonfixed,
+      ``CountingLongEdgeRibbon.C.D,
+      ``CountingLongEdgeRibbon.C.rotation,
+      ``CountingLongEdgeRibbon.C.flip,
+      ``CountingLongEdgeRibbon.C.left,
+      ``CountingLongEdgeRibbon.C.right,
+      ``CountingLongEdgeRibbon.S.D,
+      ``CountingLongEdgeRibbon.S.rotation,
+      ``CountingLongEdgeRibbon.S.flip,
+      ``CountingLongEdgeRibbon.S.input,
+      ``CountingLongEdgeRibbon.S.output,
+      ``CountingLongEdgeRibbon.LeftD,
+      ``CountingLongEdgeRibbon.D,
+      ``CountingLongEdgeRibbon.leftRotation,
+      ``CountingLongEdgeRibbon.leftFlip,
+      ``CountingLongEdgeRibbon.rotation,
+      ``CountingLongEdgeRibbon.flip,
+      ``CountingLongEdgeRibbon.leftPort,
+      ``CountingLongEdgeRibbon.rightPort,
+      ``CountingLongEdgeRibbon.chain_left_separate,
+      ``CountingLongEdgeRibbon.chain_right_separate,
+      ``CountingLongEdgeRibbon.strip_separate,
+      ``CountingLongEdgeRibbon.mirror_separate,
+      ``CountingLongEdgeRibbon.left_right_separate,
+      ``CountingLongEdgeRibbon.chain_faces,
+      ``CountingLongEdgeRibbon.chain_connected,
+      ``CountingLongEdgeRibbon.left_vertices,
+      ``CountingLongEdgeRibbon.vertices,
+      ``CountingLongEdgeRibbon.left_faces,
+      ``CountingLongEdgeRibbon.faces,
+      ``CountingLongEdgeRibbon.left_connected,
+      ``CountingLongEdgeRibbon.connected,
+      ``CountingLongEdgeRibbon.genus_zero,
+      ``CountingLongEdgeRibbon.chain_outer,
+      ``CountingLongEdgeRibbon.left_outer,
+      ``CountingLongEdgeRibbon.outer] do
+    let axs ← collectAxioms name
+    unless (axs.filter fun ax=>!allowed.contains ax).isEmpty do
+      throwError "Unexpected axioms {name}: {axs}"
+  logInfo "Long-edge topology inventory passed (57)."

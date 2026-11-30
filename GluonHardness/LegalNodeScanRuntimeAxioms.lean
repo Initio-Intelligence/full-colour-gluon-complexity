@@ -1,0 +1,27 @@
+import GluonHardness.LegalNodeScanRuntime
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.Coefficients
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.GaussianPolynomial
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.coefficientEncoding
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.polynomialEncoding
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.scanEncoding
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.eval
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.polynomial
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.nonzeroAt
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.scan
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.select
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.eval_polytime
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.nonzeroAt_polytime
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.scan_polytime
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.select_polytime
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.eval_correct
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.mem_scan
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.scan_nodup
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.select_nodup
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.mem_select
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.select_length
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.scan_length_lower
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.boundedSelect
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.boundedSelect_polytime
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.boundedSelect_correct
+
+#print axioms SourceCountingReduction.LegalNodeScanRuntime.bounded_select_length

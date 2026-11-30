@@ -1,0 +1,8 @@
+import GluonHardness.ActualCoalitionPhysical
+#print axioms SourceCountingReduction.ActualCoalitionPhysical.countAnswer_valid
+#print axioms SourceCountingReduction.ActualCoalitionPhysical.countAnswer_value
+#print axioms SourceCountingReduction.ActualCoalitionPhysical.subdivision_edges_positive
+#print axioms SourceCountingReduction.ActualCoalitionPhysical.answers_valid
+#print axioms SourceCountingReduction.ActualCoalitionPhysical.answers_value
+#print axioms SourceCountingReduction.ActualCoalitionPhysical.decision_independent_set
+#print axioms SourceCountingReduction.ActualCoalitionPhysical.decide

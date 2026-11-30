@@ -1,0 +1,6 @@
+import GluonHardness.EncodedPhysicalQueryRuntime
+#print axioms SourceCountingReduction.EncodedPhysicalQueryRuntime.gridEncoding
+#print axioms SourceCountingReduction.EncodedPhysicalQueryRuntime.inputEncoding
+#print axioms SourceCountingReduction.EncodedPhysicalQueryRuntime.directionNumerator_polytime
+#print axioms SourceCountingReduction.EncodedPhysicalQueryRuntime.directionList_polytime
+#print axioms SourceCountingReduction.EncodedPhysicalQueryRuntime.compile_polytime

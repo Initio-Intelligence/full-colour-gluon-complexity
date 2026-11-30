@@ -1,0 +1,36 @@
+import GluonHardness.ExactOneClauseRibbon
+
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.nextTable
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.prevTable
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.rotation
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.endpoints
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.vertexLabel
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.vertexRep
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.vertexDistance
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.faceLabel
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.faceRep
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.faceDistance
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.parent
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.distance
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.incidence_matches
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.vertex_cycles
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.face_cycles
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.connected
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.genus_zero
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.outerWalk
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.outerNext
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.outer_walk
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.outer_vertices
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.outer_injective
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.rotation_vertex_iff
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.outer_face
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.actual_clause_incidence
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.occurrence_shape
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.terminalDart
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.terminalNext
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.terminalOuterIndex
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.terminal_rotation
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.terminal_vertex
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.terminal_targets
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.terminal_outer
+#print axioms SourceCountingReduction.ExactOneClauseRibbon.terminal_complete
